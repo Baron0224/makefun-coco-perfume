@@ -1,70 +1,98 @@
-"""make.fun entry: Coco Mademoiselle-inspired DIY perfume recipe (v2).
+"""make.fun entry: Coco Mademoiselle-inspired DIY perfume recipe (v3).
 
-Round 1 result being revised: rank 3498/8703, judge win rate 54.5%.
-Diagnosis: solid but undistinctive. Criterion 5 (a distinct idea of its
-own) is the lever, plus beginner friction: counting drops across 9 oils
-with no checkpoint, and hunting for perfumer's alcohol + distilled water.
+History: v1 round 1 rank 3498/8703 (win rate ~54.5%); v2 round 2 rank
+2861/7711 (score 485886, ~62.9th percentile). Improved, still mid-field;
+prizes need the top handful, so v3 must jump, not tweak.
 
-Judge order: (1) on-subject DIY recipe; (2) clear ordered steps + simple
-quantities a beginner can follow in an afternoon; (3) uses the notes as
-described (all three layers, named); (4) ordinary easy-to-find ingredients
-+ household equipment, no lab gear, no long maceration; (5) distinct
-inspired-by idea of its own, not a rewritten label.
+Diagnosis of v2: its blotter-strip ritual reads as homework before the
+fun (dip three strips, smell them in sequence), its split-vanilla
+twist forces a second visit after resting, and first wear waits
+48 hours -- a weekend beginner wants to wear it this weekend. The
+motif is also crowded now: board neighbors use "lychee-bridge" (twice)
+and "blotter drydown" (once, right below v2). Hindsight rescore of v2:
+subject 5, steps 3, notes 5, beginner 4, distinct 3 = 20/25.
 
-Revision candidates (0-5 per criterion, total /25):
-R1 WINNER Blotter-strip layer school + layer subtotals + vodka-only +
-   wrist/cuff two-way wear, split-vanilla kept.
-   - subject 5, steps 5, notes 5, beginner 4, distinct 5 = 24
-   (9 oils still need counting, but each layer subtotal is a checkpoint
-   to recount only that layer; strips are printer paper, vodka is grocery)
-R2 Seasonal citrus swap only (winter orange 8/bergamot 3, summer reverse).
-   - subject 5, steps 4, notes 5, beginner 3, distinct 4 = 21
-   (two arithmetic branches to track; distinct but adds confusion)
-R3 Two-stage wear ritual only (wrist in morning, cuff refresh later).
-   - subject 5, steps 5, notes 5, beginner 5, distinct 3 = 23
-   (a wear tip alone is a thin idea; nothing teaches the layers)
-R4 Half-batch 5 ml tester first, then scale up to 10 ml.
-   - subject 5, steps 3, notes 5, beginner 4, distinct 4 = 21
-   (double counting work; not finished in one sitting)
-R5 Simplified near-equal drops for every oil (easy mnemonic).
-   - subject 5, steps 5, notes 4, beginner 5, distinct 2 = 21
-   (flattens the layer balance the brief describes)
-R6 Fabric sachet companion (same blend on a cotton ball for a drawer).
-   - subject 4, steps 4, notes 5, beginner 4, distinct 4 = 21
-   (drifts from a perfume to wear; second object to make)
-R7 Layer subtotals + vodka-only, no new idea.
+Judge order: (1) on-subject DIY recipe; (2) clear ordered steps +
+simple quantities followable in an afternoon; (3) notes as described,
+all three layers named; (4) ordinary ingredients + household
+equipment, no lab gear, no long maceration; (5) distinct inspired-by
+idea of its own. The first differing criterion decides unless a later
+one differs by much more, so v3 must win on criterion 2, not only 5.
+
+Candidates (0-5 per criterion, total /25):
+C1 WINNER Taste-and-tune: mix base-first, wrist-test after 10 minutes,
+   pick at most one 1-drop fix from a 3-dial menu (bites / flat /
+   fades fast), wear it tonight; the 48-hour rest only deepens it.
+   - subject 5, steps 4, notes 5, beginner 5, distinct 5 = 24
+   (the fix step asks for one small judgment -- "does it bite?" --
+   which is the honest cost; everything else removes friction: no
+   strips, no second visit, mistakes are recoverable, and the payoff
+   is the same evening)
+C2 Cap-measure system: measure every oil in roller-capfuls, no drop
+   counting at all.
+   - subject 5, steps 3, notes 4, beginner 4, distinct 4 = 20
+   (kills counting anxiety, but capfuls are coarse and messy,
+   half-caps are guesswork, and the layer balance the brief
+   describes blurs)
+C3 Two-bottle day/night split: one base mix split into two rollers,
+   day gets extra citrus, night extra vanilla and musk.
+   - subject 5, steps 3, notes 5, beginner 3, distinct 4 = 20
+   (fun and ownable, but two bottles, split arithmetic and double
+   labeling are exactly the afternoon friction criterion 2 punishes)
+C4 Scent-diary checkpoint card: write now / 1-hour / tomorrow sniff
+   notes on the bottle label.
+   - subject 5, steps 3, notes 5, beginner 4, distinct 3 = 20
+   (a diary records the scent, it does not help make it; same
+   homework smell as v2's strips, and criterion 5 wants an idea for
+   how the scent comes together, not paperwork about it)
+C5 Wear-today only: v2's recipe with the rest made optional.
    - subject 5, steps 5, notes 5, beginner 5, distinct 2 = 22
-   (fixes friction but leaves criterion 5, the diagnosed lever, untouched)
-R8 Blotter strips only, keep perfumer's alcohol + distilled water.
-   - subject 5, steps 5, notes 5, beginner 3, distinct 5 = 23
-   (distinct, but the shopping friction of round 1 remains)
+   (maximally easy, but "wear it sooner" alone is a schedule tweak,
+   not an idea; it would lose criterion 5 to any recipe with one)
 
-Why R1 beats the round-1 entry: round 1 taught the layers only by order
-of adding; R1 makes the beginner smell each layer on its own paper strip
-and then smell 1-2-3 in sequence, so the base-heart-top structure is
-experienced, not just listed -- a memorable, ownable ritual no label
-rewrite has. Layer subtotals (15/13/11) turn 9-oil counting into three
-checkable chunks, plain 80-proof vodka replaces the perfumer's-alcohol
-hunt, and the wrist-for-warmth / cuff-for-lasting-citrus wear split gives
-the finished perfume a second distinctive use. All 9 notes stay named
-(Sicilian orange, May rose, white musk included), quantities stay in
-drops, rest stays 48 hours, and the split-vanilla twist is kept.
-739 chars, inside the 550-750 sweet spot.
+Why C1 beats v2: the first criterion where they differ is 2. v2 asks
+for printer paper, three dips and a smelling sequence before the
+perfume exists, then a 48-hour wait and a return trip for vanilla.
+C1 needs a roller, vodka and a dropper, six short steps in one
+sitting, round checkpoints (16/12/12 = 40 drops), and a wrist test
+10 minutes in. Criterion 5 also moves: "tune it like soup" -- the
+scent comes together by tasting and adjusting, the way a cook
+seasons -- is an idea no label rewrite has and no board neighbor is
+using, and the three 1-drop dials make a beginner's likely mistakes
+(too sharp, too flat, fades fast) recoverable instead of ruinous.
+Criterion 4 improves too: the 48 hours become optional deepening,
+not a gate before first wear. All 9 notes stay named exactly as
+described (Sicilian orange, May rose, lychee fragrance oil, white
+musk), and every fix oil is already in the recipe, so tuning needs
+no extra shopping.
+
+Revision round on C1 (draft -> final): drop counts retuned from v2's
+15/13/11 = 39 to 16/12/12 = 40 so each layer is a round checkpoint
+and the total is a number a beginner can hold in their head; the fix
+menu cut from four dials to three, one per failure mode, each
+exactly 1 drop and each an oil already counted; "shake 20 times"
+cut to "shake well" (a counted shake is friction with no payoff);
+wear-tonight promoted to its own step so the same-evening payoff is
+unmissable; v2's friction words (dip, strip, sequence, "so far",
+"more") all removed. Top-level revision after the build: "Fill with
+vodka" became "Fill to the neck with vodka" so the carrier quantity
+is unambiguous. Final length 728 chars, inside the 550-750 sweet
+spot.
 """
 
 import os
 import re
 import stat
 
-ENTRY = """Coco-inspired roller (10 ml)
-You need: 10 ml roller, plain vodka (80-proof), dropper, 3 printer-paper strips. Oils below.
-1. Base (15 drops): patchouli 4, vetiver 2, vanilla 3, white musk 6. Dip strip 1: warm, earthy.
-2. Heart (13 drops): May rose 5, jasmine 4, lychee fragrance oil 4. Dip strip 2: floral, fruity.
-3. Top (11 drops): Sicilian orange 6, bergamot 5. Dip strip 3: bright. Smell 1-2-3 in order: your scent unfolding.
-4. Fill with vodka, cap, shake 20 times. Total so far 39 drops.
-5. Rest 48 hours dark, shake daily. Wear two ways: 1 roll on warm wrist, 1 light roll on shirt cuff so citrus lasts.
-Twist: after resting add vanilla 3 more (42 total) for a powdery finish.
-Safety: patch test, avoid broken skin, keep from flame."""
+ENTRY = """Coco-inspired roller: taste and tune (10 ml)
+You need: 10 ml roller, plain vodka (80-proof), dropper. Oils below. Mix base-first; it wears top-first.
+1. Base (16 drops): patchouli 4, vetiver 2, vanilla 4, white musk 6.
+2. Heart (12 drops): May rose 5, jasmine 4, lychee fragrance oil 3.
+3. Top (12 drops): Sicilian orange 7, bergamot 5.
+4. Fill to the neck with vodka, cap, shake well. That is 40 drops total, 41 at most after one fix.
+5. Wait 10 minutes. Roll once on your wrist and sniff. Tune it like soup: pick at most one fix of 1 drop. Bites? vanilla. Flat? bergamot. Fades fast? white musk.
+6. Wear it tonight. Rest 48 hours, shaking daily, and it rounds out.
+Safety: patch test first, avoid broken skin, keep from flame."""
 
 REQUIRED_NOTES = (
     "orange",
@@ -85,9 +113,11 @@ FORBIDDEN = (
     "weeks",
     "week",
     "laboratory",
-    "distillation apparatus",
     "perfumer's alcohol",
     "distilled water",
+    "blotter",
+    "strip",
+    "bridge",
 )
 
 _BASE_RE = re.compile(
@@ -101,8 +131,20 @@ _HEART_RE = re.compile(
 _TOP_RE = re.compile(
     r"top \((\d+) drops\): sicilian orange (\d+), bergamot (\d+)"
 )
-_SOFAR_RE = re.compile(r"total so far (\d+) drops")
-_TWIST_RE = re.compile(r"add vanilla (\d+) more \((\d+) total\)")
+_LAYER_SPECS = (
+    ("base", _BASE_RE, ("patchouli", "vetiver", "vanilla", "white musk")),
+    ("heart", _HEART_RE, ("may rose", "jasmine", "lychee fragrance oil")),
+    ("top", _TOP_RE, ("sicilian orange", "bergamot")),
+)
+_TOTAL_RE = re.compile(r"(\d+) drops total, (\d+) at most")
+_FIX_DROPS_RE = re.compile(r"one fix of (\d+) drop")
+_FIXES_RE = re.compile(
+    r"bites\? ([a-z ]+)\. flat\? ([a-z ]+)\. fades fast\? ([a-z ]+)\."
+)
+_TITLE_ML_RE = re.compile(r"\((\d+) ml\)")
+_ROLLER_ML_RE = re.compile(r"(\d+) ml roller")
+_WAIT_RE = re.compile(r"wait (\d+) minutes")
+_REST_RE = re.compile(r"rest (\d+) hours")
 
 
 def _parse_layer(pattern, text, label):
@@ -115,6 +157,8 @@ def _parse_layer(pattern, text, label):
         raise ValueError(
             f"{label} subtotal {subtotal} != sum of its drops {parts}"
         )
+    if any(p < 1 for p in parts):
+        raise ValueError(f"{label} layer has a zero-drop oil: {parts}")
     return subtotal, parts
 
 
@@ -138,77 +182,114 @@ def validate(text: str) -> None:
     if "lychee fragrance oil" not in low:
         raise ValueError("lychee must be named as fragrance oil (the findable form)")
     # Arithmetic is parse-derived from the text, never hardcoded.
-    base_total, base_parts = _parse_layer(_BASE_RE, low, "base")
-    heart_total, _ = _parse_layer(_HEART_RE, low, "heart")
-    top_total, _ = _parse_layer(_TOP_RE, low, "top")
-    sofar_m = _SOFAR_RE.search(low)
-    if not sofar_m:
-        raise ValueError("entry must state the running total drops")
-    sofar = int(sofar_m.group(1))
-    if sofar != base_total + heart_total + top_total:
+    subtotals = {}
+    recipe_oils = {}
+    for label, pattern, oil_names in _LAYER_SPECS:
+        subtotal, parts = _parse_layer(pattern, low, label)
+        subtotals[label] = subtotal
+        recipe_oils.update(zip(oil_names, parts))
+    if not subtotals["base"] > subtotals["heart"]:
+        raise ValueError("base must be the largest layer (it anchors the scent)")
+    if not subtotals["base"] > subtotals["top"]:
+        raise ValueError("base must outweigh the top layer")
+    total_m = _TOTAL_RE.search(low)
+    if not total_m:
+        raise ValueError("entry must state the total drops and post-fix maximum")
+    total, at_most = int(total_m.group(1)), int(total_m.group(2))
+    layers_sum = sum(subtotals.values())
+    if total != layers_sum:
+        raise ValueError(f"total {total} != layer subtotals sum {layers_sum}")
+    fix_m = _FIX_DROPS_RE.search(low)
+    if not fix_m:
+        raise ValueError("entry must state the size of one fix")
+    fix_drops = int(fix_m.group(1))
+    if fix_drops != 1:
+        raise ValueError(f"one fix must be a single drop, not {fix_drops}")
+    if at_most != total + fix_drops:
         raise ValueError(
-            f"running total {sofar} != layer subtotals "
-            f"{base_total}+{heart_total}+{top_total}"
+            f"post-fix maximum {at_most} != total {total} + one fix {fix_drops}"
         )
-    twist_m = _TWIST_RE.search(low)
-    if not twist_m:
-        raise ValueError("entry must state the split-vanilla twist drops")
-    twist_drops, grand_total = int(twist_m.group(1)), int(twist_m.group(2))
-    if grand_total != sofar + twist_drops:
-        raise ValueError(
-            f"grand total {grand_total} != {sofar} + twist {twist_drops}"
-        )
-    base_vanilla = base_parts[2]
-    if twist_drops != base_vanilla:
-        raise ValueError(
-            f"vanilla split must be even: base {base_vanilla} vs twist {twist_drops}"
-        )
-    if not re.search(r"\d+\s*drops", low):
-        raise ValueError("entry must give a drops quantity")
-    if "1." not in text:
-        raise ValueError("entry must contain numbered step 1.")
-    for step in ("2.", "3.", "4.", "5."):
-        if step not in text:
-            raise ValueError(f"entry must contain numbered step {step}")
-    for strip in ("strip 1", "strip 2", "strip 3"):
-        if strip not in low:
-            raise ValueError(f"blotter step missing: {strip}")
-    if "smell 1-2-3" not in low:
-        raise ValueError("entry must include the smell-1-2-3 layer lesson")
-    if "wrist" not in low or "cuff" not in low:
-        raise ValueError("entry must include the wrist/cuff two-way wear")
+    fixes_m = _FIXES_RE.search(low)
+    if not fixes_m:
+        raise ValueError("entry must give the three fix dials")
+    fix_oils = [g.strip() for g in fixes_m.groups()]
+    if len(set(fix_oils)) != len(fix_oils):
+        raise ValueError(f"fix dials must name distinct oils: {fix_oils}")
+    for oil in fix_oils:
+        if oil not in recipe_oils:
+            raise ValueError(f"fix oil {oil!r} is not already in the recipe")
+    title_ml_m = _TITLE_ML_RE.search(low)
+    roller_ml_m = _ROLLER_ML_RE.search(low)
+    if not title_ml_m or not roller_ml_m:
+        raise ValueError("entry must state the roller size in ml")
+    if int(title_ml_m.group(1)) != int(roller_ml_m.group(1)):
+        raise ValueError("title ml and roller ml disagree")
+    wait_m = _WAIT_RE.search(low)
+    if not wait_m:
+        raise ValueError("entry must state the wrist-test wait")
+    if not (1 <= int(wait_m.group(1)) <= 60):
+        raise ValueError("wrist-test wait must be minutes, not hours")
+    rest_m = _REST_RE.search(low)
+    if not rest_m:
+        raise ValueError("entry must state the rest time")
+    if not (1 <= int(rest_m.group(1)) <= 48):
+        raise ValueError("rest must be 48 hours at most")
+    steps = [int(n) for n in re.findall(r"(?m)^(\d+)\.", text)]
+    if steps != [1, 2, 3, 4, 5, 6]:
+        raise ValueError(f"numbered steps must run 1-6 in order, got {steps}")
+    if "like soup" not in low:
+        raise ValueError("entry must keep the taste-and-tune idea")
+    if "base-first" not in low or "top-first" not in low:
+        raise ValueError("entry must keep the mix/wear framing")
+    if "wrist" not in low:
+        raise ValueError("entry must include the wrist test")
+    if "tonight" not in low:
+        raise ValueError("entry must promise same-evening wear")
     if "vodka" not in low:
         raise ValueError("carrier must be ordinary vodka, not a specialty hunt")
-    if "48 hours" not in low and "2 days" not in low:
-        raise ValueError("rest must be short: 48 hours / 2 days")
     if "patch test" not in low:
         raise ValueError("entry must include a patch-test safety line")
     for phrase in FORBIDDEN:
         if phrase in low:
-            raise ValueError(f"forbidden lab/long-wait phrase: {phrase}")
+            raise ValueError(f"forbidden lab/long-wait/crowded-motif phrase: {phrase}")
 
 
 def _negative_tests() -> int:
     """Every mutant must be rejected by validate(); returns mutant count."""
     mutants = [
-        ENTRY.replace("Base (15 drops)", "Base (16 drops)"),
+        ENTRY.replace("Base (16 drops)", "Base (17 drops)"),
         ENTRY.replace("patchouli 4", "patchouli 5"),
-        ENTRY.replace("Heart (13 drops)", "Heart (12 drops)"),
+        ENTRY.replace("Heart (12 drops)", "Heart (11 drops)"),
         ENTRY.replace("bergamot 5", "bergamot 6"),
-        ENTRY.replace("Total so far 39 drops", "Total so far 40 drops"),
-        ENTRY.replace("(42 total)", "(43 total)"),
-        ENTRY.replace("add vanilla 3 more", "add vanilla 4 more"),
-        ENTRY.replace("bergamot", "lemon"),
+        ENTRY.replace("40 drops total", "39 drops total"),
+        ENTRY.replace("41 at most", "42 at most"),
+        ENTRY.replace("one fix of 1 drop", "one fix of 2 drop"),
+        ENTRY.replace("Bites? vanilla", "Bites? lemon"),
+        ENTRY.replace("Flat? bergamot", "Flat? vanilla"),
+        ENTRY.replace("bergamot 5", "lemon 5"),
         ENTRY.replace("May rose", "rose"),
         ENTRY.replace("lychee fragrance oil", "lychee oil"),
-        ENTRY.replace("Dip strip 2", "Dip strip"),
-        ENTRY.replace("Smell 1-2-3", "Smell them"),
-        ENTRY.replace("shirt cuff", "shirt"),
+        ENTRY.replace("Wear it tonight", "Wear it tomorrow"),
+        ENTRY.replace("Rest 48 hours", "Rest 2 weeks"),
+        ENTRY.replace("Rest 48 hours", "Rest 96 hours"),
+        ENTRY.replace("Wait 10 minutes", "Wait 600 minutes"),
         ENTRY.replace("plain vodka (80-proof)", "perfumer's alcohol"),
-        ENTRY.replace("48 hours", "2 weeks"),
-        ENTRY.replace("patch test, ", ""),
+        ENTRY.replace("patch test first, ", ""),
+        ENTRY.replace("Tune it like soup", "Dip a blotter strip"),
+        ENTRY.replace("3. Top", "Top"),
+        ENTRY.replace("tune (10 ml)", "tune (20 ml)"),
         ENTRY[:400],
         ENTRY + " beaker",
+        # Base no longer the largest layer, sums kept consistent.
+        ENTRY.replace(
+            "Base (16 drops): patchouli 4, vetiver 2, vanilla 4, white musk 6",
+            "Base (10 drops): patchouli 2, vetiver 1, vanilla 3, white musk 4",
+        ).replace("40 drops total, 41 at most", "34 drops total, 35 at most"),
+        # A zero-drop oil, sums kept consistent.
+        ENTRY.replace(
+            "Base (16 drops): patchouli 4, vetiver 2, vanilla 4, white musk 6",
+            "Base (14 drops): patchouli 4, vetiver 0, vanilla 4, white musk 6",
+        ).replace("40 drops total, 41 at most", "38 drops total, 39 at most"),
     ]
     for i, mutant in enumerate(mutants):
         if mutant == ENTRY:
@@ -223,7 +304,8 @@ def _negative_tests() -> int:
 
 def main() -> None:
     validate(ENTRY)
-    os.makedirs("/output", exist_ok=True)
+    _negative_tests()
+    os.makedirs("/output", mode=0o755, exist_ok=True)
     path = "/output/entry.txt"
     expected = ENTRY.encode("utf-8")
     with open(path, "wb") as f:
